@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+ 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day1 Assissgnment</title>
+</head>
+ <form> 
+    <label for="fn">First Name</label>
+    <input type="text"  id="fn" required><br><br>
+
+    <label for="ln">Last Name</label>
+    <input type="text" id="ln"><br><br>
+
+    <label for="edu">Education</label>
+    <select>
+        <option value="be">B.E</option>
+        <option value="bcom">B.Com</option>
+        <option value="bsc">Bsc</option>
+        <option value="msc">Msc</option>
+    </select><br><br>
+    
+    <label for="pur">Pursuing PG</label>
+    <input name="pur" type="radio" id="pur">Yes</input>
+    <input name="pur" type="radio">No</input><br><br>
+
+    <label for="edu">Course</label>
+    <select>
+        <option value="cse">CSE</option>
+        <option value="mech">Mech</option>
+        <option value="ele">Electronics</option>
+        <option value="eee">EEE</option>
+    </select><br><br>
+
+    <label for="hob">Hobbies</label>
+    <input type="checkbox">Dance</input>
+    <input type="checkbox">Singing</input>
+    <input type="checkbox">Dance</input><br><br>
+
+    <label for="fl">Upload Resume</label>
+    <input type="file" accept=".pdf"><br><br>
+
+    <label for="fb">Feedback</label>
+    <textarea rows="4" cols="10"></textarea><br><br>
+
+    <input type="submit" value="Post"> </input>
+    <input type="reset" value="Clear"> </input>
+    </form>
+</body>
+</html>
