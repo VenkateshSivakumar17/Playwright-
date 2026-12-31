@@ -1,0 +1,77 @@
+<html>
+<head>
+<title> HTML Assissgnments </title>
+</head>
+
+<body>
+
+<h1> Creating Webpage </h1>
+<h2> Greetings </h2>
+<h3> Introduction </h3>
+<h4> Content </h4>
+<h5> List of Content </h5>
+<h6> Conclusion </h6>
+<br>
+
+<p> Small habits often shape a day more than big resolutions ever do.<br><br>
+
+<strong> Making coffee at home </strong> ,<br><br>
+
+<u>stepping outside for ten minutes of sunlight </u>, or <br><br>
+
+<mark> putting your phone in another room before bed can quietly lower stress and sharpen focus </mark>. <br><br>
+
+<em>None of these moves looks dramatic on its own </em>, <br><br>
+
+<del>yet stacked over a few weeks they change how steady your energy feels </del>. <br><br>
+
+<small> Making a Small Coffee.</small> <br>
+
+ <br></p>
+
+x<sup>y</sup>
+<br>
+H<sub>2</sub>O = <strong> Water </strong>
+
+<hr＞
+<br>
+
+<h2> Link Tag </h2>
+
+<a href-"https://ww.google.com/" target-"_blank"> Google </a>
+<br>
+
+<a href="mailto:venkateshsivakumar17@gmail.com" target-"_blank"> Mail Link </a>
+<br>
+
+<h2> Lists</h2>
+
+ <ul><h3> Apple </h3>
+   <li>Iphone 15</li>
+   <li>Iphone 16</li>
+   <li>Iphone 17</li>
+   <li>Iphone 18</li>
+</u1>
+
+<ol><h3> MacBook</h3>
+   <li>MacBook 3</li>
+   <li>MacBook 4</li>
+   <li>MacBook 5</li>
+   <li>MacBook 6</li>
+</ol><br>
+
+<dl> 
+  <dt> <strong> WHO </strong> </dt>
+  <dd> World Health Organisation </dd>
+</dl>
+
+<h3> Image </h3>
+
+<img src= "butterfly.jpeg" alt ="Butterfly">
+
+<img src= "river.jpeg" alt ="River" width ="20%" height ="20%">
+
+ 
+
+
+
